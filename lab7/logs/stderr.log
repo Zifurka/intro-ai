@@ -1,0 +1,3 @@
+2026-12-22 15:16:15,813 - telegram.ext.Application - INFO - Application started
+2026-12-22 15:17:46,208 - httpx2 - INFO - HTTP Request: POST https://opencode.ai/inference/go/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-22 15:18:02,997 - httpx2 - INFO - HTTP Request: POST https://opencode.ai/inference/go/openai/v1/chat/completions "HTTP/1.1 200 OK"
